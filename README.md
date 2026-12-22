@@ -2,7 +2,7 @@
 
 An interactive browser-based web application for **EMT 5203: Experimental Stress Analysis** (BSc Mechatronic Engineering, Dedan Kimathi University of Technology, Academic Year 2026/2027).
 
-No backend or installation is required — open `index.html` in any browser or deploy directly via **GitHub Pages**.
+No backend or installation is required open `index.html` in any browser or deploy directly via **GitHub Pages**.
 
 ---
 

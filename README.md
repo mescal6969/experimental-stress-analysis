@@ -1,4 +1,4 @@
-# EMT 5203 — Interactive 2D Stress & Strain Rosette Analyzer
+# Interactive 2D Stress & Strain Rosette Analyzer
 
 An interactive browser-based web application for **EMT 5203: Experimental Stress Analysis** (BSc Mechatronic Engineering, Dedan Kimathi University of Technology, Academic Year 2026/2027).
 
